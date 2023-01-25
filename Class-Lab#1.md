@@ -1,0 +1,2 @@
+In todays lab I learned how to find the IP addresses of different locations by using the cmd prompt in windows 10.
+There were a couple of commands that helped with this one being nslookup this helped me find the IP addresses of different websites. IP config showed the current IP address I was using and showed other important info such as my DNS server.
