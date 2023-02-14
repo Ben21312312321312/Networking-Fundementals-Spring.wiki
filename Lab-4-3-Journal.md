@@ -1,0 +1,1 @@
+In todays lab I learned more about the cisco simulation system and more. we used the Simulator to test whether our ip address worked through http. we also used the routers config to configure both switches. Commands such as no shut and exit are big in configuring your devices.
