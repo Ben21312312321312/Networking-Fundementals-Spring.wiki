@@ -1,0 +1,1 @@
+In todays lab we learned how to connect routers via sniffers by using the sniffers gui we were able to connect the computers successfully. In the lab we also learned the difference between a hub  and a switch and which was more efficient than the other.
