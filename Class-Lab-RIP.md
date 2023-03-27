@@ -1,0 +1,1 @@
+In class, we learned how to use the which you do by Routing Information Protocol or RIP uses hop count as the metric to rate the value of different routes. The hop count is the number of devices that can be traversed in a route. A directly connected network has a zero metric; an unreachable network has a metric of 16.
